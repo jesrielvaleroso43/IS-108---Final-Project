@@ -1,0 +1,501 @@
+StudyHoursPerDay,AttendanceRate,PreviousGrade,SleepHours,FamilySupport,InternetAccess,ExtraCurricular,ParentEducation,TravelTime,NumAbsences,PerformanceLevel
+6.0,88.9,94.8,8.2,Medium,Yes,Yes,Graduate,3,2,High
+4.7,100.0,89.1,6.2,Low,Yes,No,High School,3,2,Average
+6.3,54.0,78.7,5.8,Medium,Yes,No,Graduate,4,3,Low
+8.0,83.4,70.2,7.0,Low,Yes,Yes,College,1,5,High
+4.5,65.2,86.4,6.7,High,Yes,No,Graduate,1,1,High
+4.5,67.7,82.7,6.3,High,Yes,No,College,3,3,High
+8.2,66.1,88.7,8.0,Low,Yes,Yes,College,2,3,High
+6.5,62.0,85.6,8.4,High,No,No,None,2,4,Average
+4.1,75.7,90.6,7.1,Medium,Yes,Yes,Graduate,3,1,High
+6.1,62.5,71.6,9.2,Medium,Yes,Yes,None,3,2,Low
+4.1,79.1,93.8,5.3,Low,Yes,Yes,Graduate,4,3,High
+4.1,74.2,80.4,6.7,Medium,No,Yes,Graduate,4,2,Average
+5.5,71.4,100.0,5.9,High,Yes,Yes,High School,3,1,High
+1.2,61.4,69.7,4.2,High,Yes,No,High School,1,1,Average
+1.6,66.3,98.8,6.9,Low,Yes,Yes,College,3,3,Low
+3.9,86.3,80.4,6.8,Low,Yes,Yes,High School,1,0,High
+3.0,82.5,70.2,9.3,Medium,Yes,Yes,Graduate,1,3,Average
+5.6,60.3,72.2,7.9,Medium,Yes,No,High School,3,1,Average
+3.2,76.5,74.2,5.5,Medium,Yes,No,High School,1,1,Low
+2.2,86.3,83.1,9.8,Medium,No,No,Graduate,1,7,Low
+7.9,50.0,84.3,8.8,High,Yes,No,College,1,3,High
+4.5,83.2,71.1,7.9,High,Yes,No,Graduate,3,2,High
+5.1,65.1,77.7,6.7,Medium,Yes,Yes,High School,2,4,Low
+2.2,83.6,100.0,5.6,High,Yes,No,College,3,4,High
+3.9,63.6,98.7,6.4,Medium,Yes,No,College,1,0,Average
+5.2,47.9,83.2,8.6,Medium,Yes,No,College,3,3,Low
+2.7,50.6,78.5,9.8,Medium,Yes,No,College,3,3,Low
+5.8,75.7,79.4,9.3,Medium,No,Yes,College,2,7,Average
+3.8,78.9,85.4,6.3,High,No,Yes,College,2,3,Average
+4.4,61.4,65.7,5.3,Medium,Yes,Yes,High School,1,2,Average
+3.8,84.6,74.9,7.2,Medium,Yes,No,College,4,4,Average
+8.7,50.1,58.0,4.3,Medium,No,Yes,High School,2,2,Low
+5.0,74.0,82.8,7.5,Low,Yes,Yes,College,4,2,Average
+2.9,56.8,85.8,6.8,High,No,No,High School,2,3,Low
+6.6,65.2,72.2,6.3,Medium,Yes,Yes,College,3,0,Average
+2.6,75.7,96.9,4.6,Medium,Yes,No,College,3,0,Average
+5.4,62.1,63.3,7.8,Medium,Yes,Yes,High School,3,3,Low
+1.1,69.2,60.4,6.2,Medium,Yes,Yes,None,4,4,Low
+2.3,90.1,80.7,5.2,Low,Yes,Yes,High School,2,6,Low
+5.4,66.3,90.6,3.0,High,Yes,No,College,1,4,Low
+6.5,87.5,98.2,7.0,Medium,Yes,Yes,Graduate,3,2,High
+5.3,58.1,72.5,9.7,High,Yes,Yes,None,3,2,Average
+4.8,82.9,90.9,9.5,High,Yes,No,College,2,8,Average
+4.4,96.6,77.5,6.3,High,No,Yes,High School,1,4,Average
+2.0,40.0,75.9,6.1,Medium,Yes,No,College,2,3,Low
+3.6,63.0,88.6,7.7,Medium,No,No,Graduate,2,1,Average
+4.1,83.7,85.8,5.5,Low,Yes,Yes,High School,2,2,High
+7.1,72.0,59.1,7.5,High,Yes,No,College,2,1,High
+5.7,80.6,95.7,8.1,Medium,No,Yes,None,3,3,High
+1.5,65.9,94.6,8.8,Medium,Yes,No,None,1,4,Low
+5.6,76.3,70.5,6.8,Medium,Yes,Yes,High School,2,0,Average
+4.2,72.7,82.7,6.7,Low,Yes,No,None,1,2,Low
+3.6,92.5,83.9,5.7,Medium,Yes,Yes,College,1,5,High
+6.2,78.8,81.1,5.8,Low,Yes,No,College,3,5,High
+7.1,80.1,71.4,6.7,High,No,Yes,College,4,3,Average
+6.9,68.8,69.9,7.6,Medium,Yes,Yes,High School,2,1,Average
+3.3,67.7,77.7,8.4,Low,Yes,Yes,High School,3,3,Low
+4.4,68.5,92.1,5.8,Medium,Yes,Yes,College,3,2,Average
+5.7,80.9,84.5,9.2,Low,Yes,No,Graduate,3,5,High
+7.0,68.7,73.6,6.6,Medium,Yes,Yes,None,1,1,Low
+4.0,79.3,87.3,7.0,High,Yes,No,Graduate,4,3,High
+4.6,100.0,50.0,5.9,Low,Yes,No,College,2,3,Low
+2.8,88.1,91.8,3.4,High,Yes,No,College,2,4,Average
+2.6,70.1,57.1,8.3,Low,Yes,Yes,College,1,2,Low
+6.6,93.0,73.7,8.1,Medium,Yes,Yes,None,2,2,High
+7.7,68.9,64.6,6.6,High,Yes,No,None,1,1,High
+4.9,44.4,62.5,7.1,Medium,Yes,Yes,College,1,0,Low
+7.0,59.9,91.9,7.8,Low,No,Yes,High School,2,2,Average
+5.7,46.9,72.4,4.7,Medium,Yes,No,Graduate,3,2,Average
+3.7,69.7,82.2,6.2,Medium,Yes,No,College,3,1,Average
+5.7,75.3,77.4,8.2,High,Yes,No,High School,2,5,Low
+8.1,100.0,83.7,5.1,Medium,Yes,Yes,College,3,7,High
+4.9,79.9,78.9,7.4,High,Yes,No,High School,3,2,High
+8.1,71.7,62.6,5.0,High,Yes,Yes,College,3,2,High
+0.0,87.4,90.0,7.7,Medium,Yes,Yes,College,1,2,Average
+6.6,41.8,72.1,6.9,High,Yes,No,Graduate,3,1,High
+5.2,78.5,59.3,4.6,Medium,Yes,Yes,College,4,2,Average
+4.4,86.6,72.9,8.7,High,Yes,Yes,College,3,2,High
+5.2,52.8,96.0,5.9,Low,Yes,Yes,College,2,5,Low
+1.0,92.2,88.2,5.8,High,Yes,No,Graduate,2,0,Low
+4.6,80.1,73.8,7.3,Medium,No,No,High School,2,3,Low
+5.7,68.8,73.8,8.7,Medium,No,No,None,2,2,Low
+8.0,84.5,74.1,5.5,Medium,No,No,High School,1,5,Average
+4.0,100.0,100.0,7.1,High,No,Yes,High School,2,3,High
+3.4,77.7,82.6,7.6,Low,No,Yes,College,3,5,Low
+4.0,78.7,83.2,8.0,Low,Yes,Yes,College,3,6,Low
+6.8,68.1,90.4,7.3,High,Yes,Yes,College,1,3,High
+5.7,62.3,80.9,6.4,High,Yes,Yes,None,4,5,Average
+3.9,87.5,74.9,5.8,High,Yes,No,College,2,2,High
+6.0,62.2,75.6,7.1,High,Yes,Yes,High School,3,0,Average
+5.2,76.1,77.1,5.4,High,Yes,Yes,College,3,6,Average
+6.9,67.8,77.6,3.0,High,Yes,Yes,College,3,5,High
+3.6,82.2,86.7,7.7,Medium,Yes,Yes,High School,4,3,Low
+4.3,80.0,78.6,8.4,Low,No,No,High School,2,6,Low
+4.2,90.6,86.8,3.5,High,Yes,Yes,None,3,3,Average
+2.1,67.3,77.0,5.5,Medium,Yes,Yes,Graduate,1,1,Average
+5.6,71.0,78.9,7.9,Low,Yes,No,Graduate,3,0,Average
+5.5,60.3,54.0,10.0,Medium,Yes,Yes,College,3,2,Average
+5.0,68.3,89.0,7.0,High,No,Yes,High School,3,2,Low
+4.5,80.7,82.2,5.9,Medium,Yes,Yes,College,1,4,High
+2.2,86.4,90.0,6.7,Medium,No,No,College,3,5,Average
+4.2,61.2,50.0,9.1,Medium,Yes,No,College,1,1,Low
+4.3,88.0,100.0,6.0,Medium,Yes,No,High School,1,4,Average
+3.4,95.3,76.3,5.8,Medium,Yes,Yes,None,3,3,Average
+4.7,81.2,91.3,6.3,Medium,Yes,No,College,2,2,High
+5.8,100.0,65.5,5.6,Low,Yes,Yes,High School,3,3,Average
+8.8,63.4,85.4,7.2,High,Yes,Yes,High School,2,2,Low
+5.3,56.3,65.4,9.4,Medium,Yes,Yes,None,1,3,Average
+5.5,48.3,70.5,7.5,High,No,Yes,College,3,5,Low
+4.9,97.4,100.0,6.6,High,Yes,No,Graduate,2,2,High
+1.2,84.8,75.7,6.6,Medium,No,No,Graduate,1,5,Low
+4.9,74.2,80.6,4.7,High,Yes,No,College,3,1,High
+5.1,79.2,88.4,8.3,Medium,Yes,No,College,2,0,High
+9.9,58.1,83.9,6.9,High,Yes,No,None,2,4,High
+4.6,100.0,79.8,6.7,Medium,Yes,Yes,College,2,6,High
+5.6,76.9,82.4,10.0,High,Yes,Yes,High School,3,4,High
+4.9,76.6,100.0,7.4,Medium,Yes,No,College,3,3,Average
+2.7,85.9,77.3,5.9,Medium,Yes,Yes,High School,3,5,Average
+7.3,82.2,80.4,6.4,Low,No,No,High School,1,2,Low
+6.5,78.4,90.6,8.7,High,Yes,Yes,None,3,2,High
+6.6,63.1,91.3,7.2,High,No,Yes,High School,3,2,High
+3.2,82.1,92.2,4.8,Medium,Yes,Yes,None,3,4,Average
+7.8,100.0,85.7,8.4,Medium,Yes,Yes,High School,2,3,High
+2.2,95.2,64.3,6.0,Medium,Yes,Yes,Graduate,3,5,Low
+6.2,98.9,97.6,9.8,High,Yes,No,College,3,2,High
+9.4,67.3,64.2,8.6,Low,Yes,Yes,College,1,2,Average
+3.0,60.2,81.6,6.3,High,Yes,No,Graduate,2,3,Average
+3.9,73.1,68.9,8.9,Medium,Yes,Yes,Graduate,3,3,Low
+5.2,75.8,77.2,7.1,Medium,Yes,Yes,College,1,4,Average
+4.0,91.4,81.9,8.3,Low,No,Yes,Graduate,4,1,Low
+1.9,49.6,81.9,7.7,Low,No,No,High School,3,0,Low
+5.1,97.9,83.1,5.7,Medium,Yes,Yes,High School,2,1,High
+2.9,72.6,97.4,6.0,Medium,Yes,No,College,1,4,Low
+5.9,68.6,83.4,8.5,High,Yes,Yes,College,1,3,High
+3.2,59.8,75.1,6.5,Low,Yes,No,College,4,4,Average
+8.1,50.2,89.6,6.4,Medium,Yes,Yes,High School,1,1,High
+3.4,87.3,92.3,5.6,Medium,Yes,No,High School,3,5,Low
+4.4,76.1,63.3,7.6,Low,Yes,No,College,2,3,High
+6.6,55.7,85.2,10.0,Low,Yes,No,High School,1,4,Low
+2.5,55.6,86.4,5.4,Medium,Yes,Yes,College,1,4,Low
+5.5,70.0,74.4,7.0,Medium,No,Yes,College,2,4,Average
+7.6,100.0,94.5,9.1,Medium,No,Yes,College,4,1,High
+1.8,71.1,76.2,6.9,Medium,Yes,No,College,2,4,Low
+5.4,52.5,79.5,7.7,Medium,No,No,Graduate,2,3,Low
+5.5,71.3,75.9,5.4,Low,No,No,College,2,2,Low
+6.6,70.9,78.2,7.6,Medium,Yes,Yes,College,2,5,Average
+2.5,40.0,64.8,6.7,High,Yes,Yes,College,2,4,Low
+2.4,74.2,60.7,8.5,Medium,Yes,Yes,High School,3,3,Low
+6.0,71.5,97.1,8.8,High,No,No,None,2,4,Average
+5.6,85.4,67.8,10.0,Medium,No,No,High School,2,4,Low
+5.5,100.0,66.1,7.9,High,Yes,No,College,1,3,High
+5.7,91.9,52.2,7.5,High,Yes,Yes,College,4,1,Average
+3.6,71.0,70.3,7.3,Medium,Yes,No,Graduate,1,2,Low
+5.5,58.4,62.1,6.5,High,Yes,No,High School,1,0,Average
+5.6,100.0,97.7,7.5,Low,Yes,Yes,High School,3,4,High
+3.6,75.9,90.1,6.6,Low,No,No,Graduate,2,1,Low
+8.7,75.2,69.7,7.3,High,Yes,No,High School,2,5,High
+5.9,74.6,100.0,9.0,High,No,No,College,2,1,Average
+2.6,78.0,89.8,5.5,Low,No,No,College,3,4,Average
+6.3,72.8,74.1,8.7,Medium,Yes,Yes,College,1,1,High
+3.1,66.4,50.0,9.0,Low,Yes,Yes,None,3,6,Low
+6.6,66.8,100.0,6.8,Medium,Yes,No,None,2,4,Average
+7.3,74.5,61.3,3.8,High,Yes,Yes,High School,2,1,Average
+3.4,66.8,58.3,6.1,Medium,Yes,No,College,2,3,Low
+6.9,64.3,90.3,8.9,Medium,Yes,No,College,1,3,High
+5.8,76.6,100.0,7.0,Medium,Yes,No,High School,3,4,Average
+6.6,71.2,94.6,5.5,Low,Yes,No,College,2,2,Average
+8.8,97.6,84.8,6.2,Medium,Yes,Yes,Graduate,2,4,High
+4.5,40.0,85.1,8.3,Medium,Yes,Yes,None,2,3,Low
+3.5,91.4,88.2,7.8,High,Yes,Yes,College,4,3,Average
+3.2,93.7,87.1,6.6,High,Yes,Yes,College,2,2,High
+3.4,43.9,81.4,6.4,Low,Yes,Yes,High School,4,4,Low
+4.8,69.9,79.3,6.4,High,Yes,Yes,High School,2,3,Average
+5.7,69.4,77.2,5.6,High,Yes,No,College,1,1,High
+5.6,53.9,69.0,9.4,High,Yes,No,Graduate,1,1,High
+6.7,63.3,74.6,6.5,Medium,Yes,Yes,Graduate,2,2,Average
+5.0,58.3,57.7,8.8,Medium,Yes,Yes,College,1,2,Average
+7.9,100.0,76.8,9.3,Medium,No,No,College,1,1,High
+4.5,89.0,66.1,8.5,Low,Yes,Yes,High School,4,6,Low
+10.4,94.1,64.8,6.4,Medium,Yes,Yes,College,3,2,High
+6.3,85.8,80.2,7.6,Medium,Yes,Yes,College,3,5,High
+3.3,58.1,94.7,7.0,Medium,Yes,No,High School,1,7,Low
+2.9,67.1,89.0,5.6,High,Yes,Yes,College,1,5,Average
+6.0,82.3,59.2,7.5,Medium,Yes,No,College,1,4,Low
+4.6,56.7,66.1,5.2,Low,Yes,Yes,High School,3,3,Low
+6.4,85.7,89.3,8.8,High,Yes,No,Graduate,4,4,High
+5.9,71.4,66.2,6.3,High,Yes,Yes,None,2,1,Average
+4.9,69.4,75.3,7.3,High,Yes,Yes,High School,1,2,Average
+3.3,85.7,84.6,7.4,High,Yes,No,None,2,4,Average
+2.0,81.7,66.4,6.6,Medium,No,No,College,2,1,Low
+4.1,69.6,79.3,7.9,High,Yes,No,College,2,4,Low
+6.7,92.4,62.0,6.3,Low,Yes,No,High School,2,6,Low
+5.4,58.8,70.8,8.3,Medium,Yes,No,College,3,3,Low
+2.5,84.2,81.8,5.0,Medium,Yes,No,High School,1,1,Average
+5.3,83.9,58.9,7.2,Low,Yes,No,College,1,2,Average
+5.8,70.4,83.3,9.9,Low,Yes,Yes,College,4,4,Average
+3.2,79.9,77.8,5.5,Medium,Yes,Yes,College,1,3,High
+5.3,56.2,84.6,6.0,High,Yes,Yes,Graduate,1,1,High
+5.1,88.9,80.7,7.8,Medium,Yes,No,High School,1,7,Average
+2.7,72.2,94.4,7.3,Low,Yes,Yes,High School,1,2,Average
+5.7,67.2,79.5,7.5,High,No,Yes,College,2,5,Average
+6.1,90.7,72.8,7.7,Medium,Yes,No,Graduate,3,6,High
+7.2,64.4,79.5,8.0,Medium,Yes,No,High School,2,1,Average
+7.1,53.9,84.5,8.7,High,Yes,No,None,2,0,High
+2.2,51.7,78.6,7.6,Medium,Yes,Yes,High School,3,2,Low
+3.1,84.1,78.5,6.6,Medium,Yes,No,College,2,3,Low
+6.0,55.8,69.6,8.0,High,Yes,Yes,High School,3,5,Average
+6.0,100.0,70.0,9.8,Medium,Yes,Yes,College,3,0,High
+6.0,43.8,61.2,6.8,Medium,Yes,Yes,Graduate,1,0,Low
+12.0,100.0,99.0,5.5,High,Yes,Yes,College,3,3,High
+6.1,78.2,63.1,8.7,High,Yes,Yes,High School,2,4,Average
+7.3,73.5,69.7,6.8,Low,No,No,College,4,3,Low
+6.9,66.8,69.4,3.7,Low,Yes,Yes,High School,2,4,Low
+6.3,81.0,88.7,8.3,Low,Yes,No,Graduate,4,3,Average
+4.4,74.4,74.5,6.2,Medium,Yes,No,College,3,5,Low
+6.5,91.5,93.0,6.9,Medium,Yes,Yes,High School,1,6,Average
+3.5,76.7,69.9,7.5,Low,No,Yes,College,2,3,Average
+4.5,77.3,81.3,7.3,High,Yes,Yes,College,4,4,Low
+4.0,69.5,68.0,8.1,Medium,Yes,No,College,3,1,Low
+5.2,74.1,100.0,6.3,Medium,Yes,Yes,None,1,3,Average
+9.6,79.6,63.7,7.8,Medium,Yes,Yes,Graduate,3,3,High
+1.3,49.3,81.7,6.6,High,Yes,Yes,Graduate,2,2,Low
+6.4,54.8,85.6,8.1,Low,Yes,No,College,1,4,Low
+1.8,86.1,83.0,7.9,Medium,Yes,No,Graduate,2,3,High
+4.1,77.6,75.8,5.6,High,Yes,Yes,High School,1,5,Average
+7.2,72.2,76.4,8.6,Medium,Yes,No,College,3,3,High
+5.1,75.3,78.5,6.2,Medium,No,No,College,2,3,Low
+2.8,80.2,76.2,8.2,Medium,No,No,College,3,2,Low
+3.6,66.9,89.6,7.6,Low,No,No,College,1,0,Average
+6.4,63.3,100.0,9.8,Low,Yes,No,High School,2,4,Average
+3.5,77.9,71.3,6.7,Medium,Yes,No,High School,1,3,Average
+5.4,60.3,61.6,6.5,Medium,No,No,High School,1,2,Low
+5.1,81.1,76.9,7.0,Low,Yes,Yes,High School,1,4,Average
+3.7,49.5,100.0,6.5,High,Yes,Yes,College,1,6,Low
+9.3,90.4,68.4,8.2,High,No,Yes,High School,2,4,High
+6.3,82.1,97.7,4.6,High,No,No,None,1,4,Average
+0.9,78.8,98.1,5.4,High,Yes,No,College,2,2,High
+5.4,89.7,71.4,5.4,Medium,Yes,Yes,College,2,1,Average
+3.7,100.0,84.8,8.4,High,Yes,No,Graduate,3,1,High
+6.7,90.2,97.5,9.6,Low,No,Yes,College,4,1,Average
+3.4,47.4,73.5,6.8,High,No,Yes,High School,2,4,Low
+4.8,55.8,75.6,6.7,High,Yes,No,Graduate,2,3,Average
+6.0,65.6,71.0,7.1,High,Yes,Yes,College,1,4,High
+6.7,75.4,65.8,8.7,High,No,Yes,None,4,4,Average
+2.6,82.8,70.2,5.6,Medium,Yes,No,College,1,2,Low
+4.3,64.1,63.3,7.4,Medium,Yes,No,Graduate,1,6,Low
+4.1,77.8,78.4,8.5,Medium,No,Yes,High School,1,3,Average
+3.7,63.7,68.8,7.8,Medium,Yes,No,High School,2,1,Average
+8.5,65.8,80.8,7.3,Low,Yes,No,High School,1,3,Average
+5.8,53.9,59.3,8.5,Medium,Yes,Yes,High School,3,2,Low
+2.5,61.2,82.0,3.0,High,Yes,Yes,College,1,2,Average
+6.8,54.7,88.0,8.0,Low,No,No,College,2,3,High
+9.2,60.4,54.1,6.0,High,Yes,Yes,None,1,3,Low
+7.1,90.8,82.5,4.3,High,No,No,Graduate,1,3,High
+2.0,60.8,92.7,7.8,High,Yes,No,College,4,3,Low
+4.0,100.0,63.5,9.1,High,Yes,No,College,1,6,Low
+7.5,82.4,98.1,6.8,Medium,Yes,Yes,Graduate,3,6,High
+3.6,77.8,83.0,8.4,High,Yes,No,None,2,3,Average
+5.9,62.1,69.5,9.4,High,Yes,Yes,College,1,3,Average
+6.5,85.5,77.3,9.0,Low,Yes,Yes,College,4,3,Average
+3.1,66.4,84.7,9.5,Medium,Yes,Yes,Graduate,1,2,High
+4.9,76.8,78.9,8.1,High,Yes,Yes,College,3,3,High
+0.0,100.0,84.5,7.1,Medium,Yes,No,High School,1,3,Average
+3.0,73.6,67.0,4.6,Medium,Yes,Yes,Graduate,3,3,Low
+4.5,92.2,80.0,6.6,High,Yes,Yes,High School,1,1,High
+2.5,64.5,61.0,5.7,Low,Yes,No,Graduate,2,4,Low
+8.3,74.5,76.7,10.0,Medium,Yes,Yes,Graduate,3,1,High
+2.1,100.0,67.2,6.7,High,Yes,No,High School,4,4,High
+4.1,65.6,69.2,7.2,Medium,Yes,Yes,College,4,2,Average
+5.3,100.0,92.8,7.8,Low,Yes,No,None,3,2,High
+7.9,85.6,91.1,7.1,Low,No,No,College,3,5,Low
+2.1,66.6,85.3,9.5,Medium,No,Yes,College,1,4,Low
+7.3,84.5,64.9,6.1,High,Yes,Yes,College,1,1,High
+5.0,89.6,74.2,7.3,Medium,Yes,Yes,Graduate,1,1,High
+3.0,84.3,92.6,5.9,Medium,No,No,College,2,5,Average
+5.9,51.4,79.7,5.0,Medium,Yes,Yes,College,2,3,High
+5.4,64.1,100.0,6.1,Medium,No,Yes,Graduate,2,1,High
+3.8,71.3,82.7,6.9,High,No,Yes,Graduate,1,1,Average
+5.1,73.9,80.3,6.4,High,No,Yes,None,3,5,Low
+4.2,84.3,74.3,6.0,Low,Yes,Yes,Graduate,1,4,High
+5.2,77.7,79.6,4.9,Medium,Yes,No,None,2,4,Low
+6.3,55.0,76.2,6.9,Low,Yes,Yes,Graduate,2,1,Average
+8.2,80.7,86.5,4.7,Medium,Yes,Yes,High School,3,0,Average
+2.5,84.2,89.5,8.1,High,Yes,No,High School,3,4,Average
+9.3,83.4,68.6,7.1,Low,Yes,No,College,2,2,High
+1.1,91.2,62.0,4.8,Medium,Yes,Yes,College,1,4,Low
+4.7,87.5,56.0,6.5,Medium,No,Yes,High School,2,1,Low
+6.2,81.9,84.1,5.9,High,Yes,Yes,None,1,1,High
+5.6,73.9,64.8,7.5,High,No,No,College,2,4,Low
+3.8,50.1,52.2,9.0,Low,No,Yes,Graduate,2,2,Low
+4.6,81.4,82.7,4.2,High,Yes,No,High School,1,1,Average
+4.0,78.1,100.0,7.2,Medium,Yes,No,High School,1,1,High
+3.8,79.1,77.9,6.8,Medium,No,No,College,4,3,Low
+6.7,55.8,88.1,8.0,High,Yes,Yes,None,4,4,High
+5.7,58.8,79.0,7.3,High,Yes,Yes,Graduate,2,2,High
+3.6,90.8,76.8,5.9,High,Yes,Yes,Graduate,1,2,High
+6.8,74.4,89.0,6.5,Medium,Yes,Yes,College,1,4,Average
+5.6,85.2,74.5,5.8,Medium,Yes,No,High School,2,3,High
+6.6,75.4,81.2,8.6,High,Yes,No,College,4,1,High
+6.3,75.4,81.9,7.0,Medium,Yes,No,College,1,1,High
+3.3,89.1,70.0,9.9,Medium,Yes,No,Graduate,3,3,Low
+3.9,67.3,89.9,6.9,Medium,Yes,Yes,College,1,2,High
+6.5,76.4,75.9,5.9,High,Yes,Yes,College,4,3,Average
+6.2,68.1,68.9,4.7,Medium,Yes,Yes,College,2,2,Average
+5.0,68.5,84.4,4.3,Low,No,No,College,3,6,Low
+5.2,70.4,67.2,4.6,High,Yes,No,Graduate,2,7,Low
+7.6,78.3,78.3,7.4,Low,Yes,No,College,2,4,Low
+3.8,67.8,77.9,7.8,Medium,Yes,Yes,College,1,2,Low
+6.1,93.8,91.0,4.6,Medium,Yes,Yes,High School,1,2,High
+4.6,61.6,83.7,8.3,Low,Yes,No,College,4,0,Low
+4.6,72.2,77.7,6.3,Low,No,Yes,College,4,5,High
+7.2,68.4,87.8,7.2,Low,Yes,No,High School,3,2,Low
+6.7,96.7,94.7,9.4,High,No,No,None,2,4,High
+6.6,77.9,84.7,8.3,Medium,Yes,No,College,3,4,Average
+7.6,90.5,78.1,6.6,High,Yes,Yes,College,1,4,High
+5.0,52.7,62.3,5.7,Medium,Yes,Yes,College,2,5,Low
+6.4,79.0,65.2,3.8,Medium,No,Yes,High School,2,3,Average
+4.4,88.3,74.3,5.9,Medium,Yes,Yes,College,2,3,Average
+5.6,76.2,70.7,6.7,Medium,Yes,Yes,None,2,5,Low
+4.7,91.0,75.8,5.5,High,Yes,No,College,1,4,Average
+5.2,67.2,78.7,6.8,Medium,Yes,No,High School,2,3,Low
+6.2,96.1,84.4,7.1,Medium,Yes,Yes,High School,3,4,Average
+3.4,100.0,77.2,6.7,High,Yes,Yes,High School,2,3,High
+9.2,69.6,83.8,6.0,High,Yes,Yes,High School,1,3,High
+3.0,68.3,78.8,7.3,High,Yes,Yes,None,1,4,High
+2.6,96.8,54.3,7.7,Medium,Yes,No,High School,1,3,Average
+7.3,98.7,66.7,5.4,High,No,Yes,College,1,1,High
+6.6,67.2,76.3,9.1,Medium,No,Yes,College,2,3,Low
+6.2,68.7,63.5,6.9,Medium,No,Yes,High School,2,2,Low
+6.3,70.8,85.2,7.0,Medium,Yes,No,Graduate,3,2,Average
+5.0,54.8,96.4,8.1,Medium,Yes,No,High School,2,4,Low
+3.2,61.2,92.6,7.3,Low,Yes,Yes,College,3,4,Low
+5.2,59.9,75.4,8.4,Medium,Yes,No,None,1,1,Low
+3.6,63.5,95.9,7.4,High,Yes,No,None,2,7,Low
+7.0,74.5,79.8,6.1,Medium,Yes,No,College,3,3,Average
+4.7,78.5,74.0,7.5,Low,Yes,Yes,College,1,2,Average
+3.3,98.3,70.6,5.3,Low,Yes,No,Graduate,1,6,Average
+4.4,60.0,74.4,7.2,High,No,No,College,3,0,Low
+5.8,89.8,73.3,7.0,Medium,Yes,No,Graduate,2,6,High
+3.9,71.8,80.0,6.7,Medium,Yes,No,None,3,3,Low
+3.4,74.3,79.9,6.8,High,Yes,No,None,1,3,Low
+5.5,85.1,78.0,4.2,High,Yes,Yes,None,3,5,Average
+5.5,58.2,83.2,6.2,Medium,Yes,No,High School,2,5,Low
+4.0,80.7,92.3,7.1,High,No,No,College,1,2,High
+4.1,77.5,89.4,7.2,High,No,No,College,2,4,Low
+5.5,82.4,60.2,5.5,High,Yes,Yes,None,1,3,High
+2.1,79.3,50.0,8.9,Low,No,No,Graduate,2,6,Low
+2.2,100.0,89.2,5.7,High,No,No,Graduate,1,1,Average
+3.6,65.4,61.6,8.5,Medium,No,Yes,High School,1,3,Low
+4.6,67.0,75.3,7.6,Medium,No,No,None,1,5,Average
+5.6,65.7,64.0,6.0,Medium,Yes,No,High School,1,3,Low
+8.0,66.7,56.4,9.7,Low,Yes,No,High School,4,2,Low
+6.7,65.4,84.5,5.2,Low,Yes,Yes,High School,1,0,Low
+4.7,92.8,87.1,8.4,High,Yes,Yes,College,2,1,High
+5.0,96.3,71.1,8.5,Low,No,No,High School,1,4,Low
+3.0,66.4,50.0,6.0,Medium,Yes,Yes,High School,2,6,Low
+5.0,62.5,71.4,9.1,Medium,Yes,No,Graduate,4,2,Low
+4.4,82.1,82.7,6.6,Low,No,Yes,College,1,4,Low
+5.6,66.7,60.3,7.4,High,No,No,Graduate,4,1,Average
+3.3,84.5,80.2,7.4,Medium,No,Yes,High School,1,1,Average
+6.0,78.0,77.8,6.8,Medium,Yes,No,High School,3,9,Low
+8.1,52.3,85.0,8.2,Medium,Yes,Yes,College,2,2,High
+4.8,98.2,79.4,8.2,Medium,Yes,Yes,None,3,2,High
+5.8,100.0,66.3,4.4,Low,Yes,Yes,None,2,3,High
+6.4,65.8,92.4,9.0,High,Yes,Yes,College,2,4,High
+4.2,69.2,76.1,4.5,High,Yes,No,College,1,2,Low
+5.4,79.3,77.7,8.5,Medium,No,No,College,1,1,Average
+5.0,80.0,66.8,8.7,High,Yes,Yes,College,4,2,High
+5.2,84.9,72.7,5.4,High,Yes,No,College,2,1,Average
+3.5,100.0,67.4,6.4,High,Yes,Yes,None,2,0,High
+5.0,72.3,75.9,5.3,Medium,Yes,No,High School,3,3,Low
+6.0,63.0,98.5,6.7,Medium,Yes,No,High School,2,2,Low
+7.9,54.3,61.5,6.5,Medium,No,No,None,4,6,Low
+6.9,64.0,58.6,8.2,High,Yes,Yes,Graduate,3,2,Average
+9.3,74.5,95.7,9.0,High,No,No,College,2,2,High
+3.5,100.0,75.5,9.1,Low,Yes,Yes,College,3,2,Average
+6.7,67.2,70.0,6.2,Medium,No,No,High School,1,6,Average
+5.4,78.4,90.5,6.7,High,Yes,Yes,High School,1,1,High
+9.4,74.8,70.7,4.5,High,Yes,No,High School,2,4,High
+3.4,92.8,99.9,5.8,High,Yes,No,None,1,4,Average
+3.3,100.0,86.1,8.4,High,No,No,High School,3,2,High
+3.8,67.0,72.1,9.4,Medium,Yes,Yes,College,4,3,Low
+0.8,67.7,100.0,5.1,Medium,Yes,No,College,2,0,Average
+3.9,90.7,70.7,6.1,High,No,Yes,College,2,3,Average
+3.5,85.2,86.9,7.0,Low,No,No,College,4,4,Average
+5.3,100.0,81.6,7.4,Medium,Yes,Yes,Graduate,2,2,High
+5.7,83.8,93.6,5.8,High,Yes,Yes,None,2,4,High
+8.8,69.6,96.7,7.6,Low,Yes,No,High School,2,0,High
+6.9,83.9,78.4,6.3,High,Yes,Yes,High School,4,2,Average
+3.8,91.6,69.0,7.0,Medium,Yes,Yes,College,2,4,Average
+3.2,87.3,83.5,7.8,High,No,Yes,Graduate,3,4,High
+6.0,82.6,69.9,7.0,Low,No,Yes,High School,3,2,Average
+2.4,91.0,100.0,6.3,Medium,Yes,No,Graduate,2,3,High
+8.7,92.5,79.6,6.8,Medium,Yes,No,Graduate,2,4,High
+7.4,95.7,73.6,6.9,Medium,Yes,Yes,High School,3,4,Average
+4.1,84.7,80.2,6.4,High,No,Yes,High School,2,3,Average
+1.6,72.5,61.8,6.6,High,No,Yes,College,3,3,Low
+7.7,77.2,66.3,9.4,Low,Yes,Yes,Graduate,4,3,Low
+4.8,93.1,92.4,7.8,Medium,No,No,High School,2,2,High
+7.5,62.7,70.1,6.6,Medium,Yes,No,College,3,3,Average
+1.8,80.5,65.4,8.0,Medium,Yes,Yes,High School,3,4,Average
+3.8,69.1,84.4,6.5,High,Yes,Yes,College,3,5,Low
+5.0,75.4,92.2,8.8,High,Yes,Yes,College,2,5,High
+5.1,94.2,86.6,7.6,High,Yes,No,College,1,1,High
+4.1,77.9,90.0,6.8,High,Yes,No,Graduate,2,5,Average
+6.2,75.7,68.9,7.7,Medium,Yes,Yes,Graduate,3,4,High
+2.9,54.6,60.9,4.6,High,No,Yes,Graduate,2,2,Low
+4.7,86.2,96.0,5.3,High,Yes,No,None,3,2,Average
+5.2,84.7,74.1,5.2,High,Yes,No,College,2,1,High
+6.0,100.0,75.0,7.2,High,Yes,Yes,High School,2,3,High
+6.4,70.4,93.9,9.6,Medium,Yes,Yes,College,1,5,High
+2.8,78.3,84.7,10.0,High,Yes,Yes,College,3,1,High
+1.9,78.7,83.5,8.0,Low,Yes,No,College,2,2,Low
+7.6,98.7,100.0,7.8,Medium,Yes,Yes,College,1,3,High
+5.7,73.6,70.3,4.3,Medium,Yes,Yes,Graduate,1,3,High
+3.5,79.2,89.1,6.2,High,Yes,No,High School,3,3,Average
+8.1,84.1,78.7,5.8,High,Yes,Yes,College,2,3,High
+5.2,77.8,81.2,6.1,High,Yes,No,High School,1,5,High
+7.4,68.3,96.3,6.7,High,Yes,Yes,High School,4,4,High
+5.1,77.9,84.1,6.3,Medium,Yes,Yes,High School,3,3,High
+9.1,91.1,84.5,4.0,High,No,No,Graduate,4,5,High
+8.5,59.6,90.9,8.1,Medium,Yes,Yes,Graduate,2,4,High
+4.5,77.0,73.6,5.4,Medium,Yes,No,Graduate,2,1,Average
+6.9,64.5,67.9,7.4,Low,No,No,Graduate,3,3,High
+6.3,92.9,65.5,10.0,High,Yes,Yes,High School,2,3,High
+7.7,52.2,54.4,5.6,High,Yes,No,High School,3,1,High
+3.1,66.6,100.0,3.2,Medium,No,Yes,College,1,5,Low
+6.4,80.7,64.8,6.6,Low,No,No,College,2,3,Low
+7.1,98.5,75.3,8.7,High,No,Yes,College,1,2,High
+1.5,74.0,74.7,9.9,Low,Yes,No,High School,1,3,Low
+2.6,66.7,81.7,5.2,High,Yes,Yes,College,1,3,High
+0.9,100.0,87.8,7.7,High,Yes,Yes,College,1,3,High
+4.5,53.3,88.3,6.3,Medium,Yes,No,High School,4,1,Low
+6.4,42.0,71.0,6.8,Medium,Yes,No,College,1,5,Low
+8.0,81.6,76.0,10.0,High,Yes,Yes,College,3,1,High
+5.1,67.5,81.4,4.7,High,No,Yes,College,3,4,Average
+8.3,59.7,75.0,7.4,Medium,Yes,No,High School,2,2,High
+2.2,85.6,97.3,7.7,High,Yes,No,College,1,3,Low
+1.6,78.7,83.9,8.6,Low,Yes,Yes,None,3,4,Low
+4.9,66.5,86.8,7.1,Medium,Yes,Yes,High School,2,3,Low
+5.8,55.8,86.0,7.5,High,Yes,Yes,College,3,8,High
+4.9,88.1,92.1,6.4,High,Yes,No,College,3,2,High
+0.9,84.8,80.2,7.4,Low,Yes,Yes,High School,4,2,Low
+4.8,73.5,62.4,6.5,High,Yes,Yes,College,2,1,High
+2.4,100.0,82.8,7.9,Medium,No,No,College,2,1,Average
+6.3,58.9,70.2,6.4,Medium,No,Yes,College,2,5,Average
+5.7,52.1,71.7,7.6,Low,Yes,Yes,College,1,2,High
+3.1,64.6,85.0,7.0,High,Yes,Yes,College,3,0,High
+4.0,74.3,92.9,8.7,Low,No,Yes,College,1,2,High
+2.9,78.7,78.3,6.9,Medium,No,Yes,High School,2,5,Low
+4.9,71.4,81.7,4.3,Medium,Yes,No,High School,3,4,Low
+6.9,80.3,98.4,8.9,High,Yes,Yes,College,2,4,High
+3.0,56.2,80.9,5.6,High,Yes,No,College,2,4,Average
+6.0,96.7,100.0,6.0,High,No,No,College,2,4,High
+3.9,73.8,84.8,6.1,Medium,No,No,High School,3,1,Low
+3.4,91.8,56.9,9.1,Medium,Yes,Yes,None,2,3,Average
+4.8,80.1,87.0,3.8,Medium,No,Yes,College,3,1,Low
+2.9,81.9,82.6,10.0,High,Yes,Yes,High School,1,4,High
+3.9,83.5,93.5,8.6,High,No,Yes,College,3,4,High
+2.6,81.7,86.1,7.3,Low,Yes,Yes,None,3,3,Low
+8.9,84.6,76.3,6.9,High,No,No,College,1,3,High
+5.1,94.9,63.3,7.4,Low,Yes,Yes,Graduate,2,3,Average
+3.6,77.9,75.5,7.8,Medium,Yes,Yes,High School,1,4,Average
+5.4,85.6,67.8,8.0,Medium,Yes,Yes,College,3,2,Average
+4.8,73.7,71.0,7.8,Medium,No,No,None,2,3,Low
+4.6,96.6,85.1,7.1,Medium,No,Yes,College,2,4,Average
+6.2,64.9,98.0,6.7,Medium,No,No,College,1,5,Low
+6.5,100.0,82.7,6.8,Medium,No,Yes,College,1,2,High
+3.9,74.4,63.6,6.7,High,Yes,No,College,1,2,Average
+3.8,53.5,83.3,8.7,Medium,Yes,No,Graduate,2,1,Average
+4.4,76.9,92.4,7.9,Low,Yes,Yes,High School,2,2,Average
+0.4,64.8,70.7,3.0,High,Yes,Yes,None,3,4,Low
+2.0,87.6,76.4,8.0,Medium,Yes,Yes,Graduate,3,2,High
+7.7,65.2,78.2,7.3,Medium,Yes,Yes,College,2,2,Average
+8.3,68.3,68.6,7.0,High,Yes,No,Graduate,4,4,High
+4.5,46.7,85.8,6.4,Medium,Yes,No,College,3,3,Low
+6.2,68.2,76.5,8.7,Low,Yes,No,Graduate,4,4,Average
+5.6,40.0,83.0,8.4,Medium,Yes,No,College,2,1,Average
+11.2,51.2,67.4,5.8,High,No,Yes,College,1,3,High
+7.2,86.4,72.8,7.6,Medium,No,Yes,Graduate,1,6,Average
+4.7,86.8,86.7,5.5,High,No,No,College,3,3,High
+3.1,81.4,73.5,4.9,Medium,Yes,Yes,High School,1,1,Average
+1.8,60.5,98.7,6.1,Low,Yes,No,High School,2,3,Low
+5.4,74.3,73.2,8.3,Medium,No,Yes,High School,2,6,Average
+3.5,74.9,80.7,8.4,High,Yes,Yes,High School,2,4,Average
+2.2,57.6,89.2,7.8,Low,Yes,No,High School,2,4,Low
+3.7,97.6,61.0,8.1,Medium,Yes,Yes,College,1,1,High
+2.8,88.2,56.9,7.8,Medium,Yes,No,College,2,5,Low
+8.4,71.7,59.7,6.0,Medium,Yes,No,College,2,0,Average
+6.8,75.4,93.2,7.6,High,Yes,No,College,4,5,High
+5.0,78.1,71.4,8.2,Low,Yes,No,None,3,2,Average
+8.0,44.4,100.0,8.1,Medium,Yes,No,None,4,0,Low
+5.2,71.3,71.2,8.8,Low,Yes,No,High School,3,3,Low
+3.3,64.8,80.2,8.1,High,No,Yes,College,2,6,Low
+8.0,60.0,96.5,7.5,Low,Yes,Yes,High School,1,3,Low
+6.1,70.8,100.0,8.6,Medium,Yes,No,High School,3,2,Average
+2.9,100.0,100.0,7.0,High,No,Yes,College,2,2,High
+4.6,84.6,92.5,5.7,High,Yes,Yes,Graduate,2,2,High
+3.2,66.4,90.3,6.8,Medium,Yes,Yes,None,2,3,Low
+2.2,83.6,85.1,5.9,Medium,Yes,No,College,2,7,Low
